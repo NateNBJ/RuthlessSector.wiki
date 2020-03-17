@@ -2,10 +2,10 @@
 
 * Fixed occasional delay before updating the danger indication stars for fleet mouse-over tooltips
 * Several changes were made to hyperspace remnants meant to make them more dangerous and less of a nuisance:
- 	Halved the default frequently of hyperspace remnant appearance
- 	Several hyperspace remnants fleets may now spawn at the same time (configurable with "chanceOfAdditionalHyperspaceRemnantFleets")
- 	Hyperspace remnants will now pursue fleets more aggressively
- 	Increased the area in which hyperspace remnants won't spawn (to make more room for systems added by mods)
+ 	* Halved the default frequently of hyperspace remnant appearance
+ 	* Several hyperspace remnants fleets may now spawn at the same time (configurable with "chanceOfAdditionalHyperspaceRemnantFleets")
+ 	* Hyperspace remnants will now pursue fleets more aggressively
+ 	* Increased the area in which hyperspace remnants won't spawn (to make more room for systems added by mods)
 * Changed: Reload penalty is now reduced by 2% per day (configurable with "reloadPenaltyReductionPerDay")
 	
 
