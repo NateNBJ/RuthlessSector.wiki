@@ -1,3 +1,8 @@
+1.2.7
+
+* Changed: Limited the number of remnant fleets that can spawn at once to 3. Configurable with "maxHyperspaceRemnantFleetsToSpawnAtOnce"
+
+
 1.2.6
 
 * Fixed occasional delay before updating the danger indication stars for fleet mouse-over tooltips
