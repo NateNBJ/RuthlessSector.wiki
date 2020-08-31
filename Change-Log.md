@@ -2,6 +2,7 @@ Unreleased Changes:
 
 * Fixed not granting XP when "showBattleDifficultyStarsOnDeploymentScreen" was set to false
 * Fixed Ruthless Sector blaming itself for errors caused by other mods during fleet generation and inflation
+* Fixed the possibility of incorrect difficulty stars on the deployment screen due to usage of right click for ship selection
 * Changed: Limited the number of remnant fleets that can spawn at once to 3. Configurable with "maxHyperspaceRemnantFleetsToSpawnAtOnce"
 * Changed: Impressive victories may no longer improve relations with hostile factions (previously only vengeful factions were excluded)
 * Changed: Hyperspace remnant fleets may no longer jump through gates (because I suspect this was confusing their AI)
