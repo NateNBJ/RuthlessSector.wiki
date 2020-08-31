@@ -5,7 +5,7 @@ Unreleased Changes:
 * Fixed the possibility of incorrect difficulty stars on the deployment screen due to usage of right click for ship selection
 * Changed: Limited the number of remnant fleets that can spawn at once to 3. Configurable with "maxHyperspaceRemnantFleetsToSpawnAtOnce"
 * Changed: Impressive victories may no longer improve relations with hostile factions (previously only vengeful factions were excluded)
-* Changed: Hyperspace remnant fleets may no longer jump through gates (because I suspect this was confusing their AI)
+* Changed: Hyperspace remnant fleets may no longer jump through jump points (because I suspect this was confusing their AI)
 
 
 1.2.6
