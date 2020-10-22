@@ -1,4 +1,4 @@
-Unreleased Changes:
+1.2.7
 
 * Fixed not granting XP when "showBattleDifficultyStarsOnDeploymentScreen" was set to false
 * Fixed Ruthless Sector blaming itself for errors caused by other mods during fleet generation and inflation
