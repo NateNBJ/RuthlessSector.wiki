@@ -6,6 +6,7 @@ Unreleased Changes:
 * Changed: Limited the number of remnant fleets that can spawn at once to 3. Configurable with "maxHyperspaceRemnantFleetsToSpawnAtOnce"
 * Changed: Impressive victories may no longer improve relations with hostile factions (previously only vengeful factions were excluded)
 * Changed: Hyperspace remnant fleets may no longer jump through jump points (because I suspect this was confusing their AI)
+* Changed: Battle size is now less of a factor when considering impressive victories (it's capped at 200 DP)
 
 
 1.2.6
