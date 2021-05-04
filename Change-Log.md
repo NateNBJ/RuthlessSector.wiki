@@ -1,3 +1,8 @@
+1.2.8
+
+* Updated compatibility to Starsector version 0.95a
+
+
 1.2.7
 
 * Fixed not granting XP when "showBattleDifficultyStarsOnDeploymentScreen" was set to false
