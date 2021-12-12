@@ -5,6 +5,7 @@ UNRELEASED
  	* "loseReputationForBeingFriendlyWithEnemies":true - Once per month you may lose up to 10 relation with a random faction due to having high relation with one of their enemies
  	* "disableVanillaDifficultyBonus":true - Disables the "additional XP due to overall battle difficulty" bonus, which will stack with the ruthless sector bonus if enabled
 * Changed: The XP/difficulty multiplier is now displayed in the fleet encounter dialog screen (just like the vanilla XP bonus) rather than as a notification
+* Removed "officerXpMult" setting due to the new vanilla setting: "officerXPRequiredMult"
 
 
 1.2.9
