@@ -1,3 +1,10 @@
+UNRELEASED
+
+* Fixed the possibility of incorrect difficulty stars on the deployment screen when scaled resolution is used
+* Added "disableVanillaDifficultyBonus" option. True by default
+* Changed: The XP/difficulty multiplier is now displayed in the fleet encounter dialog screen (just like the vanilla XP bonus) rather than as a post-battle notification
+
+
 1.2.9
 
 * Updated compatibility to Starsector version 0.95.1a
