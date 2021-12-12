@@ -1,7 +1,7 @@
 UNRELEASED
 
 * Fixed the possibility of incorrect difficulty stars on the deployment screen when scaled resolution is used
-* Added options:
+* Added features/options:
  	* "loseReputationForBeingFreindsWithEnemy":true - Once per month you may lose up to 10 relation with a random faction due to having high relation with one of their enemies
  	* "disableVanillaDifficultyBonus":true - Disables the "additional XP due to overall battle difficulty" bonus, which will stack with the ruthless sector bonus if enabled
 * Changed: The XP/difficulty multiplier is now displayed in the fleet encounter dialog screen (just like the vanilla XP bonus) rather than as a notification
