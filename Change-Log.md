@@ -2,7 +2,7 @@ UNRELEASED
 
 * Fixed the possibility of incorrect difficulty stars on the deployment screen when scaled resolution is used
 * Added option to disable "additional XP due to overall battle difficulty": "disableVanillaDifficultyBonus" - True by default
-* Changed: The XP/difficulty multiplier is now displayed in the fleet encounter dialog screen (just like the vanilla XP bonus) rather than as a post-battle notification
+* Changed: The XP/difficulty multiplier is now displayed in the fleet encounter dialog screen (just like the vanilla XP bonus) rather than as a notification
 
 
 1.2.9
