@@ -1,4 +1,4 @@
-UNRELEASED
+UNRELEASED CHANGES:
 
 * Fixed the possibility of incorrect difficulty stars on the deployment screen when scaled resolution is used
 * Added features/options:
